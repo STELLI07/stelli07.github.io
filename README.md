@@ -6,6 +6,7 @@ Ce site sert à quatre choses :
 
 - **Le site du jeu**, dans les 21 langues du jeu : `index.html` (anglais, la page principale) et un dossier par langue (`fr/`, `es/`, `ja/`…), avec les images (`img/`), les polices (`fonts/`), `site.css` et `site.js`. Ces pages sont fabriquées automatiquement à partir des textes de la fiche App Store et du jeu : ne pas les modifier à la main.
 - `privacy/` : la politique de confidentialité du jeu, en 21 langues (c'est la page demandée par Apple, Google et AdMob).
+- `delete-account/` : comment supprimer son compte Stelli, dans le jeu ou par e-mail, en 21 langues (la page demandée par Google Play, à donner dans la section « Sécurité des données » de la fiche).
 - `app-ads.txt` : la ligne demandée par AdMob pour les publicités.
 - `version.json` : le fichier que le jeu lit, quand le joueur est connecté, pour savoir s'il existe une nouvelle version.
 
